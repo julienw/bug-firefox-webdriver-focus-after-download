@@ -3,12 +3,10 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "test": "vitest run --browser.headless"
+    "test": "node test/firefox-download-focus-bug.js"
   },
   "devDependencies": {
-    "@vitest/browser-webdriverio": "^4.1.4",
-    "vite": "^8.0.2",
-    "vitest": "^4.1.4",
-    "webdriverio": "^9.27.0"
+    "geckodriver": "^6.1.0",
+    "selenium-webdriver": "^4.0.0"
   }
 }
