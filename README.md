@@ -75,6 +75,13 @@ The `document.activeElement` property is still updated by Tab (test 4 logs
 `activeElement: BUTTON`), which shows Firefox is processing the key internally.
 The `:focus` pseudo-class alone is suppressed.
 
+### Isolation
+
+Skipping test 2 (the download) causes tests 3–5 to pass, because
+`hasFocus()` never becomes `false` and all focus operations work normally.
+The failures in tests 3–5 are a direct consequence of the focus loss
+triggered by the download, not independent bugs.
+
 ### Why this matters in automated tests
 
 Tests that assert on `:focus` state or rely on keyboard navigation — for
