@@ -1,5 +1,5 @@
 {
-  "name": "bug-firefox-webdriver",
+  "name": "bug-firefox-webdriver-focus-after-download",
   "private": true,
   "type": "module",
   "scripts": {
